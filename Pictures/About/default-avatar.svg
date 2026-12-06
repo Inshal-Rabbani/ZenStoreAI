@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Default profile picture">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3886e6"/>
+      <stop offset="1" stop-color="#1c4fa0"/>
+    </linearGradient>
+    <clipPath id="c"><circle cx="60" cy="60" r="60"/></clipPath>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="120" height="120" fill="url(#bg)"/>
+    <circle cx="60" cy="47" r="22" fill="#eaf2ff"/>
+    <ellipse cx="60" cy="112" rx="40" ry="32" fill="#eaf2ff"/>
+  </g>
+</svg>

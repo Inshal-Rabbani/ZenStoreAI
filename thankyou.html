@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Zen | Thank You</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <link rel="icon" href="/SVG/01.favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/1.Header-Footer/style.css">
+    <script src="/Chat-Bot/bot.js"></script>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #3886e6;
+    margin: 0;
+}
+
+.thankyou-wrap {
+    min-height: calc(100vh - 130px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 130px 20px 60px;
+    box-sizing: border-box;
+}
+
+.thankyou-card {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.18);
+    max-width: 520px;
+    width: 100%;
+    padding: 40px 36px;
+    text-align: center;
+    color: #1f2d3d;
+}
+
+.thankyou-card img.tick {
+    width: 84px;
+    height: 84px;
+    margin-bottom: 12px;
+}
+
+.thankyou-card h1 {
+    margin: 0 0 8px;
+    font-size: 28px;
+}
+
+.thankyou-card p.lead {
+    margin: 0 0 24px;
+    color: #5b6b7f;
+}
+
+.order-summary {
+    text-align: left;
+    background: #f3f7fd;
+    border-radius: 10px;
+    padding: 16px 20px;
+    margin-bottom: 28px;
+}
+
+.order-summary div {
+    display: flex;
+    justify-content: space-between;
+    padding: 6px 0;
+    border-bottom: 1px solid #e1e9f5;
+}
+
+.order-summary div:last-child {
+    border-bottom: none;
+}
+
+.order-summary span:first-child {
+    color: #5b6b7f;
+}
+
+.order-summary span:last-child {
+    font-weight: bold;
+}
+
+.thankyou-actions {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.thankyou-actions a {
+    text-decoration: none;
+    padding: 12px 22px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.btn-primary-zen {
+    background: #3886e6;
+    color: #fff;
+}
+
+.btn-primary-zen:hover {
+    background: #2a6fc4;
+}
+
+.btn-outline-zen {
+    border: 2px solid #3886e6;
+    color: #3886e6;
+}
+
+.btn-outline-zen:hover {
+    background: #eaf2ff;
+}
+</style>
+</head>
+<body>
+
+<!-- Header -->
+<header class="transparent-header">
+    <div class="header-container">
+        <a href="/01.home.html">
+        <div class="hlogo">
+        <img src="/SVG/01.favicon.svg" alt="Company Logo">
+        </div>
+        <p id="pp">Zen Store</p></a>
+        <div class="nav-links">
+        <a href="/01.home.html">Home</a>
+        <div class="product-dropdown">
+            <a href="#">Product</a>
+            <ul class="product-menu">
+                <li><a href="/02.men.html">Men</a></li>
+                <li><a href="/02.women.html">Women</a></li>
+                <li><a href="/02.sports.html">Sports</a></li>
+            </ul>
+        </div>
+        <a href="/03.cart.html">Cart</a>
+        </div>
+        <div class="navsym">
+            <div class="profile-dropdown">
+                <a href="/08.profile.html"><i class="fas fa-user"></i></a>
+            </div>
+        </div>
+    </div>
+</header>
+
+<main class="thankyou-wrap">
+    <div class="thankyou-card">
+        <img class="tick" src="/SVG/tick.svg" alt="">
+        <h1>Thank you for your order!</h1>
+        <p class="lead">Your payment was approved and your order is being prepared.</p>
+
+        <div class="order-summary" id="order-summary">
+            <div><span>Order number</span><span id="order-number">-</span></div>
+            <div><span>Name</span><span id="order-name">-</span></div>
+            <div><span>Email</span><span id="order-email">-</span></div>
+            <div><span>Payment method</span><span id="order-method">-</span></div>
+            <div><span>Total</span><span id="order-total">-</span></div>
+        </div>
+
+        <div class="thankyou-actions">
+            <a class="btn-primary-zen" href="/02.men.html">Continue shopping</a>
+            <a class="btn-outline-zen" href="/08.profile.html">My profile</a>
+        </div>
+    </div>
+</main>
+
+<footer>
+    <div class="footer-container">
+    <div class="footer-logo">
+    </div>
+    <div class="footer-info">
+    <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+        <li><a href="/01.home.html">Home</a></li>
+        <li><a href="/02.men.html">Products</a></li>
+        </ul>
+    </div>
+    <div class="footer-contact">
+        <ul>
+        <li>Email: zenstore@gmail.com</li>
+        <li>Phone: +92 3145359284</li>
+        </ul>
+    </div>
+    <div class="footer-social">
+        <h4>Follow Us</h4>
+        <ul>
+        <li><a href="https://www.facebook.com/BataHomePK/">Facebook</a></li>
+        <li><a href="https://www.instagram.com/batapk/?hl=en">Instagram</a></li>
+        </ul>
+    </div>
+        <div class="footer-copyright">
+        <h5>&copy; 2025 Zen Store. All Rights Reserved.</h5></div>
+    </div>
+    </div>
+</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    let order = null;
+    try {
+        order = JSON.parse(localStorage.getItem("latestOrder"));
+    } catch (e) {
+        order = null;
+    }
+    const total = localStorage.getItem("totalPrice");
+
+    if (order) {
+        document.getElementById("order-number").textContent = "#" + order.orderNumber;
+        document.getElementById("order-name").textContent = order.name || "-";
+        document.getElementById("order-email").textContent = order.email || "-";
+        document.getElementById("order-method").textContent = order.paymentMethod || "-";
+    } else {
+        document.getElementById("order-summary").style.display = "none";
+    }
+    if (total) {
+        document.getElementById("order-total").textContent = "PKR " + total;
+    }
+
+    // The order is complete, so empty the cart for the next one.
+    localStorage.removeItem("cart");
+    localStorage.removeItem("totalPrice");
+});
+</script>
+</body>
+</html>
