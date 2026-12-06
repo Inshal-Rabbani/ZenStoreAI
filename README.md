@@ -1,86 +1,70 @@
-# ZenStoreAI
+# Zen Store
 
-Zen Store – A sleek and AI-powered e-commerce platform focused exclusively on shoes. Built with a user-friendly interface, seamless shopping experience, and intelligent search features, Zen Store is designed to make online shoe shopping effortless.
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
 
+A front-end e-commerce website for shoes, with an AI shopping assistant chatbot. Built as a university ICAT
+project: a complete shopping flow from browsing to checkout, plus an admin panel, written in plain HTML, CSS and
+JavaScript.
 
-### 📌 Project Overview
-This repository contains various projects including **Zen Store**, an e-commerce platform focused on selling shoes. Each folder in this repository represents a different project or component. Below is a guide on how to access and navigate through the files.
+## Features
 
----
+- **Catalogue:** men, women and sports collections (boots, formal shoes, joggers, loafers, sneakers, sandals,
+  flats, running and basketball shoes), each with a product details page.
+- **Cart and checkout:** add to cart, change quantities, checkout with EasyPaisa or cash on delivery.
+- **Accounts:** sign-up, login and a profile page with order history, kept in the browser's `localStorage`.
+- **Admin panel:** approve or reject payment requests and manage orders.
+- **AI assistant:** a Chatbase chatbot on every page answers shopping questions.
+- **Responsive UI** with Font Awesome icons and Lottie animations.
 
-## 📂 Repository Structure
-- **/ZenStore/** - This folder contains the full source code and related files for the **Zen Store** project. 
-- **/OtherProjects/** - Additional projects uploaded for reference.
+## Run it locally
 
----
+The pages use root-relative links (for example `/01.home.html`), so serve the folder with any static web server
+rather than opening the files directly. With Python:
 
-## 💡 How to Access the Files
-### Cloning the Repository
-To download the entire repository to your local machine, run the following command:
 ```bash
-git clone <repository-url>
+git clone https://github.com/Inshal-Rabbani/ZenStoreAI.git
+cd ZenStoreAI
+python -m http.server 8000
 ```
 
-### 📥 Downloading All Files
-If you prefer to download all files as a ZIP, simply click the **"Code"** button on the repository page and select **"Download ZIP"**. Extract the ZIP file to your desired location.
+Then open <http://localhost:8000>. With VS Code, the Live Server extension works too.
 
-### 📂 Combining All Files into One Project
-To merge all files into one project, place all folders and files within a single directory. 
+## Project structure
 
----
-
-## 💻 Opening the Project in VS Code
-1. Open VS Code.
-2. Click on **"File" > "Open Folder..."**.
-3. Select the folder where you combined all files.
-
-Alternatively, you can use the terminal:
-```bash
-cd <path-to-your-folder>
-code .
+```
+ZenStoreAI/
+├── index.html               # redirects to the home page
+├── 01.home.html             # home page
+├── 02.men.html, 02.women.html, 02.sports.html   # collections
+├── 02.p_descryption.html    # product details
+├── 03.cart.html             # cart
+├── 05.login.html, 06.signup.html
+├── 07.checkout.html         # checkout and payment
+├── 08.profile.html          # profile and orders
+├── admin.html               # admin panel
+├── 1.Header-Footer/style.css    # shared header and footer styles
+├── 1.Products-htmls/All Products/   # product images by category
+├── Chat-Bot/bot.js          # AI chatbot loader
+├── Pictures/                # site images, logos, payment and social icons
+├── SVG/                     # icons and favicon
+└── docs/                    # project report, documentation, presentation and poster
 ```
 
----
+## Documentation
 
-## 🔍 File Structure of Zen Store
-- **/src/** - Contains the main source code files for the front-end and back-end.
-- **/public/** - Static files and assets.
-- **/package.json** - Contains dependencies and scripts to run the project.
-- **/README.md** - Detailed documentation about the Zen Store project.
+The `docs/` folder has the project report, the technical documentation, the presentation and the poster.
 
----
+## Tech stack
 
-## 🚀 Running the Zen Store Project
-1. Navigate to the project folder:
-```bash
-cd ZenStore
-```
-2. Install dependencies:
-```bash
-npm install
-```
-3. Run the development server:
-```bash
-npm run dev
-```
+HTML5 · CSS3 · JavaScript · Bootstrap · jQuery · Font Awesome · LottieFiles · Chatbase (AI chatbot)
 
-The project will now be running locally. Open your browser and go to:
-```
-http://localhost:3000
-```
+## Author
 
----
+**Inshal Raza Rabbani** · [GitHub](https://github.com/Inshal-Rabbani)
 
-## 📄 Additional Projects
-If you want to explore other projects, navigate to their respective folders and follow similar steps to access, install dependencies, and run them.
+## License
 
----
-
-## 📣 Contributions
-Feel free to contribute to any of the projects by creating pull requests or opening issues!
-
----
-
-## 📧 Contact
-For any queries, reach out via email or GitHub issues.
-
+[MIT](LICENSE)
