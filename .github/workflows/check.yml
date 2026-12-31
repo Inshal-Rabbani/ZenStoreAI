@@ -1,0 +1,22 @@
+name: Storefront checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check catalogue and storefront
+        run: |
+          python3 catalog.py --check
+          node --check shop.js
