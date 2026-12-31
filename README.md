@@ -8,6 +8,8 @@ A browser-based shoe store built for a university ICAT project. Browse three col
 
 ## Browser demo
 
+[![Zen Store catalogue with collection filters, search, sorting and a shopping bag](preview.jpg)](https://inshal-rabbani.github.io/ZenStoreAI/)
+
 The browser demo includes the three original collections, search, sorting, a bag and a simulated checkout. It keeps the bag in this tab and collects no customer information. The original course project has separate pages for accounts, orders and the Chatbase widget. Run `python catalog.py --check` to verify all 78 entries and their image paths. Rebuild with `python catalog.py` after editing the original collections.
 
 ## Run the storefront
