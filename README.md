@@ -1,10 +1,14 @@
 ![Zen Store · Shoe catalogue · Shopping assistant · JavaScript](overview.png)
 
-[Run locally](#run-the-storefront) · [Demo walkthrough](#walk-through-an-order) · [Chatbase loader](Chat-Bot/bot.js)
+[**Visit the interactive storefront ↗**](https://inshal-rabbani.github.io/ZenStoreAI/) · [Run locally](#run-the-storefront) · [Demo walkthrough](#walk-through-an-order) · [Chatbase loader](Chat-Bot/bot.js)
 
 A browser-based shoe store built for a university ICAT project. Browse three collections, compare products, update your cart and follow a demo order through checkout. The shopping assistant uses an embedded Chatbase widget.
 
 [Project report](docs/ICAT_Report.docx) · [Technical documentation](docs/ICAT_Documentation.docx) · [Presentation](docs/ICAT_Presentation.pptx) · [Poster](docs/ICAT_Poster.pptx)
+
+## Browser demo
+
+The browser demo includes the three original collections, search, sorting, a bag and a simulated checkout. It keeps the bag in this tab and collects no customer information. The original course project has separate pages for accounts, orders and the Chatbase widget. Run `python catalog.py --check` to verify all 78 entries and their image paths. Rebuild with `python catalog.py` after editing the original collections.
 
 ## Run the storefront
 
@@ -14,7 +18,7 @@ cd ZenStoreAI
 python -m http.server 8000 --bind 127.0.0.1
 ```
 
-Open [the local store](http://127.0.0.1:8000/). The home page uses paths that start at the server root. Starting the server inside `ZenStoreAI` keeps links, images and styles working together.
+Open [the local store](http://127.0.0.1:8000/01.home.html). The home page uses paths that start at the server root. Starting the server inside `ZenStoreAI` keeps links, images and styles working together.
 
 ## Walk through an order
 

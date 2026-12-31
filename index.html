@@ -1,11 +1,13 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta http-equiv="refresh" content="0; url=/01.home.html">
-  <title>Zen Store</title>
-</head>
-<body>
-  <p><a href="/01.home.html">Open Zen Store</a></p>
-</body>
-</html>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Zen Store · Shoe finder</title><style>
+*{box-sizing:border-box}body{background:#f6f6f2;color:#161916;font:16px/1.4 system-ui,sans-serif;margin:0 auto;width:min(1200px,92%)}nav,footer,.flex,.filters,article footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}nav{padding:20px 0}nav b{font-size:25px;letter-spacing:-.07em}button,select,input{font:inherit;font-size:14px;padding:11px 16px;background:white;border:1px solid #cbcfca;border-radius:40px;color:inherit}button,select{cursor:pointer}button[aria-pressed=true],button.dark{background:#171b18;color:white;border-color:#171b18}button:hover{box-shadow:0 0 0 2px #6fa68e}header{position:relative;display:flex;align-items:center;justify-content:space-between;background:#d7f79c;overflow:hidden;border-radius:20px;padding:38px 5%;gap:10px;min-height:245px}h1{font-size:clamp(44px,6.5vw,85px);font-weight:750;line-height:.98;letter-spacing:-.075em;margin:12px 0 22px}small,.tag{font:600 12px monospace;letter-spacing:.09em}.hero{width:40%;position:absolute;right:5%;top:8%;height:84%;object-fit:contain;transform:rotate(-13deg);mix-blend-mode:multiply}header>div{position:relative;z-index:1;width:65%}header p{margin:0;font-size:15px;max-width:48ch}.filters{margin:26px 0 10px}#list{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}article{background:white;border:1px solid #e6e8e0;border-radius:16px;min-width:0;padding:16px;display:flex;flex-direction:column}article img{object-fit:contain;width:100%;height:165px;transition:.25s transform}article:hover img{transform:scale(1.05)}h3{margin:5px 0 12px;font-size:17px;line-height:1.25;letter-spacing:-.03em}article small,#count{color:#636860;font-size:12px}article footer{margin-top:auto;font-size:14px}article button{padding:9px 14px}footer{margin:30px 0;font-size:14px}article footer{margin-bottom:0}a{color:inherit}dialog{color:inherit;width:min(490px,94%);border:none;padding:25px;border-radius:20px}dialog::backdrop{background:#10181499}dialog button{padding:8px 13px}dialog h2{margin:0}.item{border-bottom:1px solid #ddd;padding:16px 0}.item button{font-size:19px}#count{margin:10px 0 15px}#search{width:180px}.flex{gap:7px}#purchase{padding:15px;width:100%}#msg{line-height:1.5;font-size:14px}#purchase:disabled{opacity:.35;cursor:default}
+@media(max-width:930px){#list{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:690px){#list{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}article{padding:12px}article img{height:112px}article footer{gap:7px}article button{width:100%}nav .tag{display:none}header{padding:22px 17px;min-height:195px}header p{font-size:13px}header>div{width:68%}.hero{right:0;width:39%}h1{font-size:39px}#search{width:140px}.filters button{padding:9px 12px}article small{letter-spacing:0}h3{font-size:15px}}
+</style></head><body>
+<nav><b>ZEN STORE<span style="color:#76ab27">.</span></b><span class="tag">INTERACTIVE STOREFRONT &nbsp; / &nbsp; PKR</span><button class="dark" id="cart">Bag (0)</button></nav>
+<header><div><small>THE SHOE EDIT &nbsp; / &nbsp; 01</small><h1>Find your stride.</h1><p>Explore the collection and try a sample checkout. No payments or accounts.</p></div><img alt="" class="hero" id="hero"></header>
+<div class="filters"><div class="flex" id="groups"><button aria-pressed="true">All</button><button>Sports</button><button>Women</button><button>Men</button></div><div class="flex"><input id="search" type="search" placeholder="Search shoes" aria-label="Search shoes"><select id="sort" aria-label="Sort by"><option value="default">Featured</option><option value="asc">Price ↑</option><option value="desc">Price ↓</option></select></div></div>
+<div id="count" aria-live="polite">Loading the catalogue…</div>
+<main id="list"></main>
+<dialog id="drawer"><div class="flex"><h2>Your bag</h2><button id="close">Close</button></div><div id="contents"></div><p class="flex"><b>Total</b><strong id="total"></strong></p><button id="purchase" class="dark">Complete demo checkout</button><p id="msg" role="status"></p></dialog>
+<footer><a href="https://inshal-rabbani.github.io/">Inshal Rabbani</a> <span>University demo · Browser memory only</span><a href="https://github.com/Inshal-Rabbani/ZenStoreAI">Source ↗</a></footer>
+<script src="shop.js"></script></body></html>

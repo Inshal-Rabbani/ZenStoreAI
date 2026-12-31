@@ -1,0 +1,548 @@
+[
+  {
+    "group": "Sports",
+    "name": "Elite Running Shoes",
+    "src": "1.Products-htmls/All Products/Sports/Running/01.png",
+    "price": 23800,
+    "category": "Running"
+  },
+  {
+    "group": "Sports",
+    "name": "Speedster Runners",
+    "src": "1.Products-htmls/All Products/Sports/Running/02.png",
+    "price": 25200,
+    "category": "Running"
+  },
+  {
+    "group": "Sports",
+    "name": "Trail Running Shoes",
+    "src": "1.Products-htmls/All Products/Sports/Running/03.png",
+    "price": 26600,
+    "category": "Running"
+  },
+  {
+    "group": "Sports",
+    "name": "Marathon Performance",
+    "src": "1.Products-htmls/All Products/Sports/Running/04.png",
+    "price": 28000,
+    "category": "Running"
+  },
+  {
+    "group": "Sports",
+    "name": "Cushioned Running",
+    "src": "1.Products-htmls/All Products/Sports/Running/05.png",
+    "price": 29400,
+    "category": "Running"
+  },
+  {
+    "group": "Sports",
+    "name": "Speed Runner Trainers",
+    "src": "1.Products-htmls/All Products/Sports/Running/06.png",
+    "price": 30800,
+    "category": "Running"
+  },
+  {
+    "group": "Sports",
+    "name": "High Performax Basketball",
+    "src": "1.Products-htmls/All Products/Sports/Basketball/01.png",
+    "price": 28000,
+    "category": "Basketball"
+  },
+  {
+    "group": "Sports",
+    "name": "Court King s",
+    "src": "1.Products-htmls/All Products/Sports/Basketball/02.png",
+    "price": 29400,
+    "category": "Basketball"
+  },
+  {
+    "group": "Sports",
+    "name": "Fast Break Shoes",
+    "src": "1.Products-htmls/All Products/Sports/Basketball/03.png",
+    "price": 30800,
+    "category": "Basketball"
+  },
+  {
+    "group": "Sports",
+    "name": "Air Dunk Basketball",
+    "src": "1.Products-htmls/All Products/Sports/Basketball/04.png",
+    "price": 32200,
+    "category": "Basketball"
+  },
+  {
+    "group": "Sports",
+    "name": "Hoops Pro Shoes",
+    "src": "1.Products-htmls/All Products/Sports/Basketball/05.png",
+    "price": 33600,
+    "category": "Basketball"
+  },
+  {
+    "group": "Sports",
+    "name": "Jump Boost",
+    "src": "1.Products-htmls/All Products/Sports/Basketball/06.png",
+    "price": 35000,
+    "category": "Basketball"
+  },
+  {
+    "group": "Women",
+    "name": "Glamorous Heels",
+    "src": "1.Products-htmls/All Products/Women/Fancy Shoes/01.png",
+    "price": 12600,
+    "category": "Fancy Shoes"
+  },
+  {
+    "group": "Women",
+    "name": "Sparkly Stilettos",
+    "src": "1.Products-htmls/All Products/Women/Fancy Shoes/02.png",
+    "price": 14000,
+    "category": "Fancy Shoes"
+  },
+  {
+    "group": "Women",
+    "name": "Chic Platform Heels",
+    "src": "1.Products-htmls/All Products/Women/Fancy Shoes/03.png",
+    "price": 15400,
+    "category": "Fancy Shoes"
+  },
+  {
+    "group": "Women",
+    "name": "Elegant Slingbacks",
+    "src": "1.Products-htmls/All Products/Women/Fancy Shoes/04.png",
+    "price": 16800,
+    "category": "Fancy Shoes"
+  },
+  {
+    "group": "Women",
+    "name": "Classic Pumps",
+    "src": "1.Products-htmls/All Products/Women/Fancy Shoes/05.png",
+    "price": 18200,
+    "category": "Fancy Shoes"
+  },
+  {
+    "group": "Women",
+    "name": "Luxe Peep-Toe Shoes",
+    "src": "1.Products-htmls/All Products/Women/Fancy Shoes/06.png",
+    "price": 19600,
+    "category": "Fancy Shoes"
+  },
+  {
+    "group": "Women",
+    "name": "Cute Ballet Flats",
+    "src": "1.Products-htmls/All Products/Women/Flats/01.png",
+    "price": 8400,
+    "category": "Flats"
+  },
+  {
+    "group": "Women",
+    "name": "Comfy Slip-On Flats",
+    "src": "1.Products-htmls/All Products/Women/Flats/02.png",
+    "price": 9800,
+    "category": "Flats"
+  },
+  {
+    "group": "Women",
+    "name": "Boho Chic Flats",
+    "src": "1.Products-htmls/All Products/Women/Flats/03.png",
+    "price": 11200,
+    "category": "Flats"
+  },
+  {
+    "group": "Women",
+    "name": "Sparkling Flat Sandals",
+    "src": "1.Products-htmls/All Products/Women/Flats/04.png",
+    "price": 12600,
+    "category": "Flats"
+  },
+  {
+    "group": "Women",
+    "name": "Floral Print Flats",
+    "src": "1.Products-htmls/All Products/Women/Flats/05.png",
+    "price": 14000,
+    "category": "Flats"
+  },
+  {
+    "group": "Women",
+    "name": "Trendy Espadrille Flats",
+    "src": "1.Products-htmls/All Products/Women/Flats/06.png",
+    "price": 15400,
+    "category": "Flats"
+  },
+  {
+    "group": "Women",
+    "name": "Cozy Joggers",
+    "src": "1.Products-htmls/All Products/Women/Joggers/01.png",
+    "price": 8400,
+    "category": "Joggers"
+  },
+  {
+    "group": "Women",
+    "name": "Luxe Sweatpants",
+    "src": "1.Products-htmls/All Products/Women/Joggers/02.png",
+    "price": 9800,
+    "category": "Joggers"
+  },
+  {
+    "group": "Women",
+    "name": "Comfy Athleisure Joggers",
+    "src": "1.Products-htmls/All Products/Women/Joggers/03.png",
+    "price": 11200,
+    "category": "Joggers"
+  },
+  {
+    "group": "Women",
+    "name": "Casual Joggers",
+    "src": "1.Products-htmls/All Products/Women/Joggers/04.png",
+    "price": 12600,
+    "category": "Joggers"
+  },
+  {
+    "group": "Women",
+    "name": "Relaxed Fit Joggers",
+    "src": "1.Products-htmls/All Products/Women/Joggers/05.png",
+    "price": 14000,
+    "category": "Joggers"
+  },
+  {
+    "group": "Women",
+    "name": "Slim Fit Joggers",
+    "src": "1.Products-htmls/All Products/Women/Joggers/06.png",
+    "price": 15400,
+    "category": "Joggers"
+  },
+  {
+    "group": "Women",
+    "name": "Elegant Flat",
+    "src": "1.Products-htmls/All Products/Women/Sandals/01.png",
+    "price": 7000,
+    "category": "Sandals"
+  },
+  {
+    "group": "Women",
+    "name": "Sparkly Toe-Post",
+    "src": "1.Products-htmls/All Products/Women/Sandals/02.png",
+    "price": 8400,
+    "category": "Sandals"
+  },
+  {
+    "group": "Women",
+    "name": "Chic Ankle Strap",
+    "src": "1.Products-htmls/All Products/Women/Sandals/03.png",
+    "price": 9800,
+    "category": "Sandals"
+  },
+  {
+    "group": "Women",
+    "name": "Bohemian",
+    "src": "1.Products-htmls/All Products/Women/Sandals/04.png",
+    "price": 11200,
+    "category": "Sandals"
+  },
+  {
+    "group": "Women",
+    "name": "Casual Slip-On",
+    "src": "1.Products-htmls/All Products/Women/Sandals/05.png",
+    "price": 12600,
+    "category": "Sandals"
+  },
+  {
+    "group": "Women",
+    "name": "Luxurious Strap",
+    "src": "1.Products-htmls/All Products/Women/Sandals/06.png",
+    "price": 14000,
+    "category": "Sandals"
+  },
+  {
+    "group": "Women",
+    "name": "Sporty Pink",
+    "src": "1.Products-htmls/All Products/Women/Sneakers/01.png",
+    "price": 16800,
+    "category": "Sneakers"
+  },
+  {
+    "group": "Women",
+    "name": "Casual Slip-On",
+    "src": "1.Products-htmls/All Products/Women/Sneakers/02.png",
+    "price": 18200,
+    "category": "Sneakers"
+  },
+  {
+    "group": "Women",
+    "name": "Stylish High-Tops",
+    "src": "1.Products-htmls/All Products/Women/Sneakers/03.png",
+    "price": 19600,
+    "category": "Sneakers"
+  },
+  {
+    "group": "Women",
+    "name": "Luxe Leather",
+    "src": "1.Products-htmls/All Products/Women/Sneakers/04.png",
+    "price": 21000,
+    "category": "Sneakers"
+  },
+  {
+    "group": "Women",
+    "name": "Floral Print",
+    "src": "1.Products-htmls/All Products/Women/Sneakers/05.png",
+    "price": 22400,
+    "category": "Sneakers"
+  },
+  {
+    "group": "Women",
+    "name": "Sporty Running",
+    "src": "1.Products-htmls/All Products/Women/Sneakers/06.png",
+    "price": 23800,
+    "category": "Sneakers"
+  },
+  {
+    "group": "Men",
+    "name": "Leather Formal Shoes",
+    "src": "1.Products-htmls/All Products/Men/Formal Shoes/01.png",
+    "price": 12600,
+    "category": "Formal Shoes"
+  },
+  {
+    "group": "Men",
+    "name": "Black Dress Shoes",
+    "src": "1.Products-htmls/All Products/Men/Formal Shoes/02.png",
+    "price": 14000,
+    "category": "Formal Shoes"
+  },
+  {
+    "group": "Men",
+    "name": "Brown Leather Loafers",
+    "src": "1.Products-htmls/All Products/Men/Formal Shoes/03.png",
+    "price": 15400,
+    "category": "Formal Shoes"
+  },
+  {
+    "group": "Men",
+    "name": "Oxford Formal Shoes",
+    "src": "1.Products-htmls/All Products/Men/Formal Shoes/04.png",
+    "price": 16800,
+    "category": "Formal Shoes"
+  },
+  {
+    "group": "Men",
+    "name": "Classic Brown Formal",
+    "src": "1.Products-htmls/All Products/Men/Formal Shoes/05.png",
+    "price": 18200,
+    "category": "Formal Shoes"
+  },
+  {
+    "group": "Men",
+    "name": "Black Leather Slip",
+    "src": "1.Products-htmls/All Products/Men/Formal Shoes/06.png",
+    "price": 19600,
+    "category": "Formal Shoes"
+  },
+  {
+    "group": "Men",
+    "name": "Sporty Joggers",
+    "src": "1.Products-htmls/All Products/Men/Joggers/01.png",
+    "price": 8400,
+    "category": "Joggers"
+  },
+  {
+    "group": "Men",
+    "name": "Comfort Joggers",
+    "src": "1.Products-htmls/All Products/Men/Joggers/02.png",
+    "price": 9800,
+    "category": "Joggers"
+  },
+  {
+    "group": "Men",
+    "name": "Casual Joggers",
+    "src": "1.Products-htmls/All Products/Men/Joggers/03.png",
+    "price": 11200,
+    "category": "Joggers"
+  },
+  {
+    "group": "Men",
+    "name": "Grey Joggers",
+    "src": "1.Products-htmls/All Products/Men/Joggers/04.png",
+    "price": 12600,
+    "category": "Joggers"
+  },
+  {
+    "group": "Men",
+    "name": "Tech Joggers",
+    "src": "1.Products-htmls/All Products/Men/Joggers/05.png",
+    "price": 14000,
+    "category": "Joggers"
+  },
+  {
+    "group": "Men",
+    "name": "Slim Fit Joggers",
+    "src": "1.Products-htmls/All Products/Men/Joggers/06.png",
+    "price": 15400,
+    "category": "Joggers"
+  },
+  {
+    "group": "Men",
+    "name": "Running Sneakers",
+    "src": "1.Products-htmls/All Products/Men/Sneakers/01.png",
+    "price": 16800,
+    "category": "Sneakers"
+  },
+  {
+    "group": "Men",
+    "name": "Sports Sneakers",
+    "src": "1.Products-htmls/All Products/Men/Sneakers/02.png",
+    "price": 18200,
+    "category": "Sneakers"
+  },
+  {
+    "group": "Men",
+    "name": "Casual Sneakers",
+    "src": "1.Products-htmls/All Products/Men/Sneakers/03.png",
+    "price": 19600,
+    "category": "Sneakers"
+  },
+  {
+    "group": "Men",
+    "name": "Streetwear Sneakers",
+    "src": "1.Products-htmls/All Products/Men/Sneakers/04.png",
+    "price": 21000,
+    "category": "Sneakers"
+  },
+  {
+    "group": "Men",
+    "name": "High-Top Sneakers",
+    "src": "1.Products-htmls/All Products/Men/Sneakers/05.png",
+    "price": 22400,
+    "category": "Sneakers"
+  },
+  {
+    "group": "Men",
+    "name": "Classic Sneakers",
+    "src": "1.Products-htmls/All Products/Men/Sneakers/06.png",
+    "price": 23800,
+    "category": "Sneakers"
+  },
+  {
+    "group": "Men",
+    "name": "Leather Boots",
+    "src": "1.Products-htmls/All Products/Men/Boots/01.png",
+    "price": 23800,
+    "category": "Boots"
+  },
+  {
+    "group": "Men",
+    "name": "Combat Boots",
+    "src": "1.Products-htmls/All Products/Men/Boots/02.png",
+    "price": 25200,
+    "category": "Boots"
+  },
+  {
+    "group": "Men",
+    "name": "Chelsea Boots",
+    "src": "1.Products-htmls/All Products/Men/Boots/03.png",
+    "price": 26600,
+    "category": "Boots"
+  },
+  {
+    "group": "Men",
+    "name": "Winter Boots",
+    "src": "1.Products-htmls/All Products/Men/Boots/04.png",
+    "price": 28000,
+    "category": "Boots"
+  },
+  {
+    "group": "Men",
+    "name": "Tactical Boots",
+    "src": "1.Products-htmls/All Products/Men/Boots/05.png",
+    "price": 29400,
+    "category": "Boots"
+  },
+  {
+    "group": "Men",
+    "name": "Hiking Boots",
+    "src": "1.Products-htmls/All Products/Men/Boots/06.png",
+    "price": 30800,
+    "category": "Boots"
+  },
+  {
+    "group": "Men",
+    "name": "Leather Loafers",
+    "src": "1.Products-htmls/All Products/Men/Loofers/01.png",
+    "price": 11200,
+    "category": "Loafers"
+  },
+  {
+    "group": "Men",
+    "name": "Casual Loafers",
+    "src": "1.Products-htmls/All Products/Men/Loofers/02.png",
+    "price": 12600,
+    "category": "Loafers"
+  },
+  {
+    "group": "Men",
+    "name": "Slip-On Loafers",
+    "src": "1.Products-htmls/All Products/Men/Loofers/03.png",
+    "price": 14000,
+    "category": "Loafers"
+  },
+  {
+    "group": "Men",
+    "name": "Comfort Loafers",
+    "src": "1.Products-htmls/All Products/Men/Loofers/04.png",
+    "price": 15400,
+    "category": "Loafers"
+  },
+  {
+    "group": "Men",
+    "name": "Fashion Loafers",
+    "src": "1.Products-htmls/All Products/Men/Loofers/05.png",
+    "price": 16800,
+    "category": "Loafers"
+  },
+  {
+    "group": "Men",
+    "name": "Formal Loafers",
+    "src": "1.Products-htmls/All Products/Men/Loofers/06.png",
+    "price": 18200,
+    "category": "Loafers"
+  },
+  {
+    "group": "Men",
+    "name": "Comfort Slippers",
+    "src": "1.Products-htmls/All Products/Men/Slippers/01.png",
+    "price": 7000,
+    "category": "Slippers"
+  },
+  {
+    "group": "Men",
+    "name": "Cotton Slippers",
+    "src": "1.Products-htmls/All Products/Men/Slippers/02.png",
+    "price": 8400,
+    "category": "Slippers"
+  },
+  {
+    "group": "Men",
+    "name": "Summer Slippers",
+    "src": "1.Products-htmls/All Products/Men/Slippers/03.png",
+    "price": 9800,
+    "category": "Slippers"
+  },
+  {
+    "group": "Men",
+    "name": "Leather Slippers",
+    "src": "1.Products-htmls/All Products/Men/Slippers/04.png",
+    "price": 11200,
+    "category": "Slippers"
+  },
+  {
+    "group": "Men",
+    "name": "Slip-on Slippers",
+    "src": "1.Products-htmls/All Products/Men/Slippers/05.png",
+    "price": 12600,
+    "category": "Slippers"
+  },
+  {
+    "group": "Men",
+    "name": "Fashion Slippers",
+    "src": "1.Products-htmls/All Products/Men/Slippers/06.png",
+    "price": 14000,
+    "category": "Slippers"
+  }
+]
