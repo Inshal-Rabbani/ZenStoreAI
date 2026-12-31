@@ -1,4 +1,6 @@
-# Zen Store
+![Zen Store · Shoe catalogue · Shopping assistant · JavaScript](overview.png)
+
+[Run locally](#run-the-storefront) · [Demo walkthrough](#walk-through-an-order) · [Chatbase loader](Chat-Bot/bot.js)
 
 A browser-based shoe store built for a university ICAT project. Browse three collections, compare products, update your cart and follow a demo order through checkout. The shopping assistant uses an embedded Chatbase widget.
 
