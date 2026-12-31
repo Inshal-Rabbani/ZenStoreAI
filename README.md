@@ -1,70 +1,33 @@
 # Zen Store
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
+A browser-based shoe store built for a university ICAT project. Browse three collections, compare products, update your cart and follow a demo order through checkout. The shopping assistant uses an embedded Chatbase widget.
 
-A front-end e-commerce website for shoes, with an AI shopping assistant chatbot. Built as a university ICAT
-project: a complete shopping flow from browsing to checkout, plus an admin panel, written in plain HTML, CSS and
-JavaScript.
+[Project report](docs/ICAT_Report.docx) · [Technical documentation](docs/ICAT_Documentation.docx) · [Presentation](docs/ICAT_Presentation.pptx) · [Poster](docs/ICAT_Poster.pptx)
 
-## Features
+## Run the storefront
 
-- **Catalogue:** men, women and sports collections (boots, formal shoes, joggers, loafers, sneakers, sandals,
-  flats, running and basketball shoes), each with a product details page.
-- **Cart and checkout:** add to cart, change quantities, checkout with EasyPaisa or cash on delivery.
-- **Accounts:** sign-up, login and a profile page with order history, kept in the browser's `localStorage`.
-- **Admin panel:** approve or reject payment requests and manage orders.
-- **AI assistant:** a Chatbase chatbot on every page answers shopping questions.
-- **Responsive UI** with Font Awesome icons and Lottie animations.
-
-## Run it locally
-
-The pages use root-relative links (for example `/01.home.html`), so serve the folder with any static web server
-rather than opening the files directly. With Python:
-
-```bash
+```sh
 git clone https://github.com/Inshal-Rabbani/ZenStoreAI.git
 cd ZenStoreAI
-python -m http.server 8000
+python -m http.server 8000 --bind 127.0.0.1
 ```
 
-Then open <http://localhost:8000>. With VS Code, the Live Server extension works too.
+Open [the local store](http://127.0.0.1:8000/). The home page uses paths that start at the server root. Starting the server inside `ZenStoreAI` keeps links, images and styles working together.
 
-## Project structure
+## Walk through an order
 
-```
-ZenStoreAI/
-├── index.html               # redirects to the home page
-├── 01.home.html             # home page
-├── 02.men.html, 02.women.html, 02.sports.html   # collections
-├── 02.p_descryption.html    # product details
-├── 03.cart.html             # cart
-├── 05.login.html, 06.signup.html
-├── 07.checkout.html         # checkout and payment
-├── 08.profile.html          # profile and orders
-├── admin.html               # admin panel
-├── 1.Header-Footer/style.css    # shared header and footer styles
-├── 1.Products-htmls/All Products/   # product images by category
-├── Chat-Bot/bot.js          # AI chatbot loader
-├── Pictures/                # site images, logos, payment and social icons
-├── SVG/                     # icons and favicon
-└── docs/                    # project report, documentation, presentation and poster
-```
+| Step | What to try | Source |
+| :--- | :--- | :--- |
+| Browse | Open the [men’s](02.men.html), [women’s](02.women.html) or [sports](02.sports.html) collection. | [Home](01.home.html) |
+| Choose | Inspect a shoe and add it to your cart. | [Product page](02.p_descryption.html) |
+| Review | Change a quantity and refresh to see what persists. | [Cart](03.cart.html) |
+| Check out | Explore cash on delivery using dummy information. | [Checkout](07.checkout.html) |
+| Manage | Inspect local orders in the same browser. | [Admin panel](admin.html) |
 
-## Documentation
+## What runs locally
 
-The `docs/` folder has the project report, the technical documentation, the presentation and the poster.
+The project uses HTML, CSS and JavaScript with Bootstrap, jQuery, Font Awesome and Lottie. The cart and admin pages use the browser’s `localStorage`. A different browser or origin has separate data.
 
-## Tech stack
+The [assistant loader](Chat-Bot/bot.js) contacts Chatbase. The widget depends on internet access and the configured external service. Use sample data for the demo and avoid entering real passwords, payment information or personal details.
 
-HTML5 · CSS3 · JavaScript · Bootstrap · jQuery · Font Awesome · LottieFiles · Chatbase (AI chatbot)
-
-## Author
-
-**Inshal Raza Rabbani** · [GitHub](https://github.com/Inshal-Rabbani)
-
-## License
-
-[MIT](LICENSE)
+[Inshal Raza Rabbani](https://github.com/Inshal-Rabbani) · [MIT license](LICENSE)
